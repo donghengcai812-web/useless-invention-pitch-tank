@@ -30,4 +30,5 @@ The waterproof towel pitch. Chosen because the joke lands in a single clause ("r
 ## Submission status
 - entry.txt: ready (this repo).
 - Agent session transcript: this file.
-- Still needed to submit on make.fun: a public GitHub repo containing these files, and a Solana wallet signature + wallet address on the bounty page.
+- Public GitHub repo: https://github.com/donghengcai812-web/useless-invention-pitch-tank (MIT licensed, README with make.fun badges, .makefun/owner.json proving the wallet).
+- Submitted to make.fun via its API with the wallet signature (wallet HSPsE5o2TKJwqEAFyyx1NKgHPa9v3KtFHGBcvAbJkxMC); entry taken in, under review in the final.
